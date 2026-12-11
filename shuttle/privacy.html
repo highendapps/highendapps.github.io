@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하이엔드 셔틀도우미 개인정보처리방침</title>
+<style>
+  body { font-family: system-ui, "Malgun Gothic", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 18px 48px; line-height: 1.7; color: #1b1b1b; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.15rem; margin-top: 2em; }
+  table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+  .muted { color: #666; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>하이엔드 셔틀도우미 개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 10일</p>
+
+<p>하이엔드 셔틀도우미(이하 "앱")는 학원 셔틀 담당 직원이 구글 시트의 셔틀 명단을 읽어 노선 순서를 만들고, 카카오내비로 길 안내를 넘기는 안드로이드 앱입니다. 앱은 학원 직원만 사용하며 판매하거나 광고하지 않습니다.</p>
+
+<h2>1. 앱이 접근하는 구글 사용자 데이터</h2>
+<table>
+<tr><th>권한(범위)</th><th>접근하는 것</th><th>쓰는 곳</th></tr>
+<tr><td>구글 스프레드시트 읽기 전용<br><code>spreadsheets.readonly</code></td><td>지점 설정에 입력한 셔틀시트(평일·토·일·방학특강)의 셀 값과 색</td><td>요일·담당자·구간별 탑승 인원, 장소, 시각을 읽어 노선 순서를 만듭니다. 이 시트들은 읽기만 하고 고치지 않습니다.</td></tr>
+<tr><td>앱이 만들었거나 사용자가 고른 파일만<br><code>drive.file</code></td><td>앱에서 만들거나 사용자가 직접 고른 '장소표' 시트 하나</td><td>장소의 위치 정보(아래 2항)를 지점 직원끼리 공유하려고 이 시트에 적고 읽습니다.</td></tr>
+</table>
+<p>구글 로그인 정보(비밀번호)는 앱이 받지 않습니다. 접근 토큰은 기기 메모리에서만 쓰고 저장하지 않습니다.</p>
+
+<h2>2. 저장하는 것과 저장하지 않는 것</h2>
+<p><b>장소표(지점 직원이 공유하는 구글 시트)에 적는 것</b>: 시트의 장소 표현(예: "○○역 2번 출구"), 검색어, 카카오 장소ID·장소URL, 직원이 현장에서 "현재 위치로 지정"한 위도·경도와 오차, 수정일.</p>
+<p><b>기기에 저장하는 것</b>: 지점 설정(지점 이름, 거점 주소, 시트 ID).</p>
+<p><b>저장하지 않는 것</b>: 셔틀시트의 학생 이름·전화번호, 카카오 검색 결과의 좌표·주소, 운행 중 위치 기록. 이름은 노선 화면의 인원 명단과 색 확인 알림에 보여 주기만 하고, 노선을 닫으면 버립니다. 전화번호는 화면에 적지 않으며, [전화] 버튼을 누르면 번호가 입력된 폰의 전화 화면을 열 뿐입니다.</p>
+
+<h2>3. 위치 정보</h2>
+<p>앱은 다음 경우에만 정확한 위치를 씁니다.</p>
+<ul>
+<li>직원이 장소 화면에서 "현재 위치로 지정"을 누를 때 (확인 후 장소표에 저장)</li>
+<li>구간 안내를 시작한 뒤, 도착지 근처 알림과 다음 장소 안내를 위해 알림이 표시된 동안 (최대 2시간, 기록하지 않음)</li>
+</ul>
+<p>백그라운드 위치 권한은 요청하지 않습니다.</p>
+
+<h2>4. 외부 서비스로 보내는 것</h2>
+<ul>
+<li><b>구글</b>: 시트 읽기·장소표 쓰기 요청</li>
+<li><b>카카오(로컬 API)</b>: 장소 검색어, 거점 주변 검색을 위한 좌표, 좌표를 주소로 바꾸는 요청</li>
+<li><b>카카오내비</b>: 길 안내할 경유지·도착지의 이름과 좌표</li>
+</ul>
+<p>학생 이름·전화번호는 어떤 외부 서비스에도 보내지 않습니다. 이 밖에 제3자에게 데이터를 제공·판매하지 않으며, 광고·분석 도구를 넣지 않았습니다.</p>
+
+<h2>5. 구글 사용자 데이터의 제한적 사용</h2>
+<p>앱이 구글 API로 받은 정보의 사용과 다른 앱으로의 전송은 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다. 구글 사용자 데이터는 위 1항의 노선 만들기와 장소 공유에만 쓰고, 광고나 AI 모델 학습에 쓰지 않으며, 사람이 따로 열람하지 않습니다.</p>
+
+<h2>6. 데이터 삭제와 권한 철회</h2>
+<ul>
+<li>장소표의 위치: 앱의 [저장한 위치 지우기], 또는 장소표 시트에서 그 줄 삭제</li>
+<li>기기의 지점 설정: 앱 삭제 또는 앱 데이터 지우기</li>
+<li>구글 접근 권한: <a href="https://myaccount.google.com/permissions">구글 계정의 서드파티 연결</a>에서 앱 권한 삭제</li>
+</ul>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:highendapps205@gmail.com">highendapps205@gmail.com</a></p>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 올립니다.</p>
+
+<p><a href="index.html">앱 소개로 돌아가기</a></p>
+</body>
+</html>
