@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수업 문자 개인정보처리방침</title>
+<link rel="stylesheet" href="../shuttle/fonts/pretendard.css">
+<style>
+  :root { --teal:#0F766E; --teal-soft:#E6F4F2; --line:#E1E8E6; --ink:#16282A; --muted:#566664; --bg:#F6F8F7;
+    --font:"Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:var(--font); font-size:17px; line-height:1.75; color:var(--ink); background:#fff; word-break:keep-all; overflow-wrap:break-word; }
+  a { color:var(--teal); }
+  b { color:var(--teal); font-weight:700; }
+  code { font-size:.85em; background:var(--bg); padding:1px 6px; border-radius:6px; border:1px solid var(--line); }
+  .wrap { max-width:820px; margin:0 auto; padding:0 24px; }
+  header { background:var(--teal-soft); padding:56px 0 36px; }
+  h1 { margin:0; color:var(--teal); font-size:clamp(1.9rem,5.5vw,2.7rem); line-height:1.25; letter-spacing:-.03em; }
+  h1 span { display:block; font-size:.42em; margin-bottom:8px; }
+  .date { display:inline-block; font-size:.88rem; font-weight:700; background:#fff; border-radius:999px; padding:4px 14px; margin-top:16px; }
+  main { padding:8px 0 64px; }
+  h2 { margin:44px 0 14px; padding-top:26px; border-top:1px solid var(--line); color:var(--teal); font-size:1.25rem; }
+  main > h2:first-child { border-top:0; margin-top:24px; padding-top:0; }
+  p { margin:0 0 12px; } ul { margin:0 0 12px; padding-left:1.15em; } li { margin-bottom:4px; }
+  .table { overflow-x:auto; margin:4px 0 14px; border:1px solid var(--line); border-radius:14px; }
+  table { border-collapse:collapse; width:100%; min-width:520px; font-size:.93rem; }
+  th,td { padding:11px 16px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+  th { background:var(--bg); color:var(--teal); } tr:last-child td { border-bottom:0; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1><span>수업 문자</span>개인정보처리방침</h1>
+  <p class="date">시행일: 2026년 12월 17일</p>
+  <p>수업 문자(이하 "앱")는 학원 원장이 구글 시트의 출석부를 읽어 수업별 명단을 확인하고, 수업 안내·수업 후 문자·공지를 <b>원장이 승인할 때만</b> 원장 본인의 폰 문자로 보내며, 학부모 답장을 정리하는 안드로이드 앱입니다. 학원 직원만 쓰며 판매·광고를 하지 않습니다.</p>
+</div></header>
+
+<div class="wrap"><main>
+<h2>1. 앱이 접근하는 구글 사용자 데이터</h2>
+<div class="table"><table>
+<tr><th>권한(범위)</th><th>접근하는 것</th><th>쓰는 곳</th></tr>
+<tr><td>구글 스프레드시트 읽기 전용<br><code>spreadsheets.readonly</code></td><td>설정에 입력한 출석부·셔틀표 시트의 셀 값과 글자색</td><td>수업별 명단, 예상 출결, 셔틀 승차 시각·장소를 읽어 문자 대상과 내용을 만듭니다. 이 권한으로는 시트를 고치지 않습니다.</td></tr>
+<tr><td>앱이 만들었거나 사용자가 고른 파일만<br><code>drive.file</code></td><td>① 사용자가 파일 고르기 창에서 직접 고른 셔틀표·출석부 ② 앱이 만든 폴더 "수업안내 관련 파일"과 그 안의 파일</td><td>사용자가 버튼을 누르고 확인 창에서 승인할 때만 씁니다: 결석·휴강·아웃 학생의 셔틀표 이름 글자색 바꾸기, 월말 보고서 저장, 월 전환(보관 사본 만들기 후 출석부의 달·날짜·출결 칸 고치기)</td></tr>
+</table></div>
+<p>구글 비밀번호는 앱이 받지 않습니다. 접근 토큰은 기기 메모리에서만 쓰고 저장하지 않습니다.</p>
+
+<h2>2. 기기에서 쓰는 권한</h2>
+<ul>
+<li><b>문자 보내기</b>(SEND_SMS): 원장이 승인한 문자(사진 문자 포함)를 한 명씩 개별 발송합니다. 승인 없이는 보내지 않습니다.</li>
+<li><b>문자 읽기</b>(READ_SMS): 출석부 보호자 번호에서 온 답장만 골라 정리하는 데 씁니다. 읽은 글은 기기 메모리에만 두고 저장하지 않습니다.</li>
+<li><b>알림</b>, <b>부팅 시 실행</b>: 발송 준비·결석 확인 알림을 띄우고 재부팅 뒤 다시 예약합니다.</li>
+<li>사진 문자의 사진은 안드로이드 사진 선택창으로 고른 것만 쓰며 저장하지 않습니다.</li>
+</ul>
+
+<h2>3. 저장하는 것과 저장하지 않는 것</h2>
+<p><b>기기에 저장</b>: 설정(시트 주소, 알림 시각, 기본 문구), 처리한 수업 날, 보낸 기록(시각·수업·통수·사진 장수), 정리 결과 카드(요약·분류·처리 상태).</p>
+<p><b>저장하지 않음</b>: 학생 이름·전화번호·답장 글·사진은 화면에 보여 주는 동안만 메모리에 있고 파일·로그에 남기지 않습니다. 전화번호는 화면에 적지 않습니다.</p>
+<p><b>예외</b>: 원장이 [보고서 저장]을 누르면 학생 이름·학년·수업·적힌 글(전화번호 제외)이 원장 본인 구글 드라이브의 "수업안내 관련 파일" 폴더에 구글시트로 저장됩니다. 이 파일은 공유하지 않습니다.</p>
+
+<h2>4. 외부로 나가는 것</h2>
+<ul>
+<li><b>구글</b>: 시트 읽기, 승인한 쓰기 요청.</li>
+<li><b>Claude(Anthropic)</b>: 답장 정리를 위해 원장이 직접 복사해 붙여넣는 글에는 <b>이름·전화번호가 없고</b> "수업명 순번"으로만 적히며, 답장 속 이름·번호도 가려집니다. 앱이 Claude로 자동 전송하지 않습니다.</li>
+<li>이 밖에 제3자에게 데이터를 제공·판매하지 않으며 광고·분석 도구를 넣지 않았습니다.</li>
+</ul>
+
+<h2>5. 구글 사용자 데이터의 제한적 사용</h2>
+<p>앱이 구글 API로 받은 정보의 사용과 전송은 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다. 구글 사용자 데이터는 위 1항의 목적에만 쓰고, 광고나 AI 모델 학습에 쓰지 않으며, 사람이 따로 열람하지 않습니다.</p>
+
+<h2>6. 삭제와 권한 철회</h2>
+<ul>
+<li>기기의 설정·기록: 앱 삭제 또는 앱 데이터 지우기</li>
+<li>월말 보고서 파일·보관 사본: 구글 드라이브의 "수업안내 관련 파일" 폴더에서 삭제</li>
+<li>구글 접근 권한: <a href="https://myaccount.google.com/permissions">구글 계정의 서드파티 연결</a>에서 앱 권한 삭제</li>
+</ul>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:highendapps205@gmail.com">highendapps205@gmail.com</a></p>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 올립니다.</p>
+<p><a href="index.html">앱 소개로 돌아가기</a></p>
+</main></div>
+</body>
+</html>
