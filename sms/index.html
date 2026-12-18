@@ -19,6 +19,9 @@
   .card b { color:var(--teal); }
   ul { padding-left:1.15em; } li { margin-bottom:6px; }
   .note { background:#FFF7E6; border-radius:12px; padding:14px 18px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin:12px 0; }
+  .shots figure { margin:0; } .shots img { width:100%; height:auto; border:1px solid var(--line); border-radius:16px; display:block; }
+  .shots figcaption { font-size:.88rem; color:var(--muted); margin-top:6px; line-height:1.5; }
   footer { padding:40px 0 64px; color:var(--muted); font-size:.92rem; }
 </style>
 </head>
@@ -33,6 +36,14 @@
 <div class="card"><b>수업 후 문자·전체 공지</b> — 출석자(또는 전원)를 확인하고 글과 사진을 붙여 개별 발송.</div>
 <div class="card"><b>답장 정리</b> — 이름·번호를 가린 글을 Claude 채팅에 붙여넣고, 결과를 카드로 받아 답변을 골라 보냄.</div>
 <div class="card"><b>셔틀표 결석 표시 · 월말 보고서 · 월 전환</b> — 버튼을 누르고 확인 창에서 승인할 때만 시트를 고칩니다.</div>
+<h2>화면 미리 보기</h2>
+<p>화면 속 이름과 번호는 모두 지어낸 시험용 데이터입니다.</p>
+<div class="shots">
+<figure><img src="img/home.png" alt="첫 화면: 발송 준비 알림 카드와 수업 목록" loading="lazy"><figcaption>첫 화면 — 발송 준비와 수업 목록</figcaption></figure>
+<figure><img src="img/class.png" alt="수업 화면: 문자 버튼 세 개와 학생 목록" loading="lazy"><figcaption>수업 화면 — 안내 문자·수업 후 문자·전체 공지</figcaption></figure>
+<figure><img src="img/after.png" alt="수업 후 문자: 출석한 학생만 체크하는 명단" loading="lazy"><figcaption>수업 후 문자 — 출석한 학생 고르기</figcaption></figure>
+<figure><img src="img/approve.png" alt="안내 문자 승인 화면: 미리 보기와 받는 학생" loading="lazy"><figcaption>안내 문자 승인 — 눌러야만 보냅니다</figcaption></figure>
+</div>
 <h2>안전 규칙</h2>
 <ul>
 <li>승인 없이는 절대 보내지 않습니다. 시간이 지나도 저절로 보내지 않습니다.</li>
